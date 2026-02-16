@@ -1,0 +1,11 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin or private areas
+Disallow: /dashboard/
+Disallow: /login
+Disallow: /register
+
+# Sitemap location
+Sitemap: https://top-home-web-kf7g.vercel.app/sitemap.xml
